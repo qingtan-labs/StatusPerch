@@ -5,4 +5,6 @@ Choose a language:
 - [English](en/README.md) — default documentation language
 - [简体中文](zh-Hans/README.md)
 
-These manuals apply to StatusPerch 1.0.0 and later unless a page states otherwise.
+These guides describe StatusPerch 1.0.2. Earlier releases may have different setup and update options.
+
+本手册以 StatusPerch 1.0.2 为准。早期版本的首次设置和更新选项可能不同。

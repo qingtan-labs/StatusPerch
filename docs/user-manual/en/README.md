@@ -1,6 +1,6 @@
 # StatusPerch User Manual
 
-> A quieter menu bar for macOS — local, lightweight, and permission-free.
+> Organize your Mac menu bar locally without Screen Recording or Accessibility access.
 
 ## Contents
 
@@ -12,5 +12,5 @@
 | [Troubleshooting](4-troubleshooting.md) | Missing controls, Spotlight duplicates, conflicts, login issues |
 | [FAQ](5-faq.md) | Privacy, permissions, notch, two-row limits, compatibility |
 
-Applicable version: StatusPerch 1.0.0 and later unless a page says otherwise.
+This guide covers StatusPerch 1.0.2. The interactive preview and the first-run Launch at Login choice were introduced in this version.
 
