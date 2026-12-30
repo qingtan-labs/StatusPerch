@@ -20,6 +20,8 @@ On macOS 27, choose the amount of space used while items are hidden:
 
 The native macOS `«` overflow control can still appear while items are hidden.
 
+Only Extended uses extra spacers. Disconnecting a wide display releases unused space and clears stale restart prompts. The menu indicates when Extended matches Standard.
+
 ## Auto-Hide After Expanding
 
 - Off: items stay expanded until you click the chevron.
@@ -29,7 +31,7 @@ The timer waits while you are using a menu, reading a StatusPerch dialog, or kee
 
 ## Launch at Login
 
-Enables or disables automatic startup. Standard macOS login-item registration is preferred. An ad-hoc build may display Compatibility Mode, which uses a user-only LaunchAgent. Approval Required means macOS needs a decision in System Settings.
+Opt in when you first launch from Applications. Existing settings carry over. If approval is pending, choose Open Login Items Settings or Cancel Request. Compatibility Mode uses a per-user LaunchAgent when the system service is unavailable.
 
 ## Language
 
@@ -45,6 +47,8 @@ The menu, tooltips, alerts, and VoiceOver labels update immediately.
 - **Check for Updates…** checks immediately, including for a version you previously dismissed.
 
 When a newer stable release is available, **Download Update** saves it directly to Downloads and opens the installation window. StatusPerch does not silently replace the installed app. Choosing **Not Now** prevents another automatic prompt for that same version; the next version can still be suggested. If the Mac is offline, automatic checks remain silent and menu-bar organization continues normally.
+
+Weekly checks continue while the app stays open and catch up after sleep. Manual checks do not change that schedule. Only downloads with a matching SHA-256 are saved and opened. Quit the old version before replacing it.
 
 ## Report an Issue
 

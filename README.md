@@ -36,15 +36,15 @@ StatusPerch is a compact native macOS utility that places a movable boundary in 
 
 | Version | System | Architecture | Installer |
 | --- | --- | --- | --- |
-| 1.0.1 | macOS 13 Ventura or later | Apple silicon + Intel (Universal 2) | [StatusPerch-1.0.1-Universal.dmg](https://github.com/qingtan-labs/StatusPerch/releases/download/v1.0.1/StatusPerch-1.0.1-Universal.dmg) |
+| 1.0.2 | macOS 13 Ventura or later | Apple silicon + Intel (Universal 2) | [StatusPerch-1.0.2-Universal.dmg](https://github.com/qingtan-labs/StatusPerch/releases/download/v1.0.2/StatusPerch-1.0.2-Universal.dmg) |
 
-SHA-256: `239ee4ff1cc75bd7d5b2a8154cacc03e71e24e5931a403ebecade252433eb827`
+SHA-256: `68109fb23f613b42a23090fee13cd01ffec0b3012d16fcf0610f0266d5aa816d`
 
 The checksum is also provided as a separate `SHA256SUMS` file on the [Releases page](https://github.com/qingtan-labs/StatusPerch/releases).
 
-> **Current signing status:** 1.0.1 is ad-hoc signed but not Apple-notarized. For the first launch, Control-click StatusPerch in Applications and choose **Open**. Never disable Gatekeeper. See the [safe installation guide](docs/user-manual/en/1-installation.md).
+> **First launch** · 1.0.2 is ad-hoc signed and has not been notarized by Apple. If blocked, verify the download and see the [installation guide](docs/user-manual/en/1-installation.md). macOS 15 and later use Privacy & Security for review.
 
-> **macOS 27:** Version 1.0.1 restores collection for Apple's redesigned menu bar. After upgrading, Command-drag the divider, chevron, and collected items into order once. Hidden items move into the system `«` overflow area while collapsed. Extended is the recommended default for complete collection; Standard and Compact are optional shorter ranges for smaller icon groups.
+> **macOS 27** · Extended uses only the spacers needed by the current displays. A restart is suggested only when more are needed. The system « overflow may still appear.
 
 ## Highlights
 
@@ -63,7 +63,7 @@ The checksum is also provided as a separate `SHA256SUMS` file on the [Releases p
 
 1. Download and open the DMG.
 2. Drag StatusPerch into Applications.
-3. Control-click StatusPerch and choose **Open** on the first launch.
+3. Launch from Applications. Choose whether to start at login and try the blue preview button.
 4. Hold Command and drag the chevron and boundary to the desired positions.
 5. Move items you want to collect to the left of the boundary.
 6. Click the chevron to hide or reveal the collected area.
@@ -83,7 +83,7 @@ StatusPerch uses the ordering behavior provided by macOS. Some Apple system item
 - [Security policy](SECURITY.md)
 - [Support](SUPPORT.md)
 - [Changelog](CHANGELOG.md)
-- [1.0.1 release notes](docs/release-notes/v1.0.1.md)
+- [1.0.2 release notes](docs/release-notes/v1.0.2.md)
 
 ## Privacy
 
@@ -108,4 +108,4 @@ StatusPerch 是一款轻量、原生、本地优先的 macOS 菜单栏收纳工�
 - [安全安装说明](docs/user-manual/zh-Hans/1-installation.md)
 - [隐私说明](PRIVACY.md#简体中文)
 
-1.0.1 尚未经过 Apple 公证，首次运行请在“应用程序”中按住 Control 点击 StatusPerch，然后选择“打开”；不要关闭 Gatekeeper。macOS 27 用户升级后需按住 Command 重新排列一次小竖线、箭头和待收纳图标。
+1.0.2 使用临时签名，尚未经过 Apple 公证。升级前请退出旧版。首次打开遇到拦截时请先阅读[安装指南](docs/user-manual/zh-Hans/1-installation.md)。

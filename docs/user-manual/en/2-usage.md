@@ -2,7 +2,7 @@
 
 ## One-time arrangement
 
-1. Launch StatusPerch.
+1. Launch StatusPerch. Try the blue chevron in the guide. It changes only the preview.
 2. Hold the Command key.
 3. Drag the slim divider to the right of the items you want to collect.
 4. Keep the StatusPerch chevron immediately to the right of the divider.

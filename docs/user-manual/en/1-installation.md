@@ -8,19 +8,19 @@
 
 ## Download
 
-Download the DMG from the public GitHub Releases page. For 1.0.1, the file is:
+Download the DMG from the public GitHub Releases page. For 1.0.2, the file is:
 
-`StatusPerch-1.0.1-Universal.dmg`
+`StatusPerch-1.0.2-Universal.dmg`
 
 Verify SHA-256 in Terminal if desired:
 
 ```bash
-shasum -a 256 ~/Downloads/StatusPerch-1.0.1-Universal.dmg
+shasum -a 256 ~/Downloads/StatusPerch-1.0.2-Universal.dmg
 ```
 
 Expected checksum:
 
-`239ee4ff1cc75bd7d5b2a8154cacc03e71e24e5931a403ebecade252433eb827`
+`68109fb23f613b42a23090fee13cd01ffec0b3012d16fcf0610f0266d5aa816d`
 
 ## Install
 
@@ -29,24 +29,23 @@ Expected checksum:
 3. Eject the StatusPerch disk image.
 4. Open Applications.
 
-## First open for the current unsigned build
+## First launch
 
-Version 1.0.1 is ad-hoc signed but not Apple-notarized. Do not disable Gatekeeper.
+This build is ad-hoc signed and has not been notarized by Apple. First try opening it from Applications. Launch at Login is optional and unchecked on a new install.
 
-1. Control-click StatusPerch in Applications.
-2. Choose **Open**.
-3. Review the warning and choose **Open** again.
+- **macOS 15 or later** · Control-click cannot override Gatekeeper. If macOS cannot verify the developer, confirm the official source and compare the checksum above. Only if you trust the verified file, review the StatusPerch entry under System Settings → Privacy & Security and choose Open Anyway.
+- **macOS 13 and 14** · After verifying the source and checksum, you can Control-click StatusPerch in Applications and choose Open.
 
-If macOS does not show the Open option, go to System Settings → Privacy & Security and use the specific Open Anyway entry for StatusPerch. Never run a command that globally disables macOS security checks.
+If the checksum differs or macOS warns about damage or malware, stop. Keep Gatekeeper enabled. See [Apple’s guidance](https://support.apple.com/102445).
 
 ## Upgrade
 
-Quit StatusPerch, then replace the existing application in Applications with the newer one. The stable bundle identifier preserves preferences. On macOS 27, Command-drag the divider, chevron, and collected items into order once after upgrading to 1.0.1.
+Right-click the chevron and quit the old version before replacing StatusPerch in Applications. Version 1.0.2 keeps the preferences and menu-bar position identifiers used by 1.0.1. If an upgrade from an older release leaves icons out of order, hold Command and drag them back into place.
 
 ## Uninstall
 
-1. Right-click the chevron and choose Quit StatusPerch.
-2. Disable Launch at Login from the StatusPerch menu before quitting when possible.
+1. Turn off Launch at Login.
+2. Right-click the chevron and choose Quit StatusPerch.
 3. Move `/Applications/StatusPerch.app` to Trash.
 4. If a compatibility login item remains, remove `~/Library/LaunchAgents/com.yestar.menu-organizer.plist`.
 

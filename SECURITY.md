@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-Security fixes are provided for the latest published version when practical. Currently supported: **1.0.1**.
+Security fixes are provided for the latest published version when practical. Currently supported: **1.0.2**.
 
 ## Reporting a vulnerability
 

@@ -2,6 +2,13 @@
 
 All notable public changes to StatusPerch are documented here.
 
+## [1.0.2] — 2026-12-30
+
+- 引导支持预览，首次登录启动由用户选择。修复关闭弹窗后无法继续自动收起、宽屏断开后残留占位与重启提示的问题。
+- 修正更新提示中的当前版本，补齐常驻和唤醒后的每周检查。应用内下载须通过 SHA-256 校验。
+- Updated the interactive guide, login choices, display handling and auto-collapse. Fixed version reporting, weekly checks and download verification.
+- [中英文发行说明 / Release notes](docs/release-notes/v1.0.2.md)
+
 ## [1.0.1] — 2026-09-19
 
 - Restored menu-bar collection on macOS 27 using bounded native status items compatible with the new layout.

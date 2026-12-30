@@ -36,15 +36,15 @@ StatusPerch 是一款轻量、原生的 macOS 菜单栏收纳工具。它在菜�
 
 | 版本 | 系统要求 | 架构 | 安装包 |
 | --- | --- | --- | --- |
-| 1.0.1 | macOS 13 Ventura 或更高版本 | Apple 芯片 + Intel（Universal 2） | [StatusPerch-1.0.1-Universal.dmg](https://github.com/qingtan-labs/StatusPerch/releases/download/v1.0.1/StatusPerch-1.0.1-Universal.dmg) |
+| 1.0.2 | macOS 13 Ventura 或更高版本 | Apple 芯片 + Intel（Universal 2） | [StatusPerch-1.0.2-Universal.dmg](https://github.com/qingtan-labs/StatusPerch/releases/download/v1.0.2/StatusPerch-1.0.2-Universal.dmg) |
 
-SHA-256：`239ee4ff1cc75bd7d5b2a8154cacc03e71e24e5931a403ebecade252433eb827`
+SHA-256：`68109fb23f613b42a23090fee13cd01ffec0b3012d16fcf0610f0266d5aa816d`
 
 也可从 [Releases 页面](https://github.com/qingtan-labs/StatusPerch/releases)下载独立的 `SHA256SUMS` 校验文件。
 
-> **当前签名状态：** 1.0.1 使用临时签名，尚未经过 Apple 公证。首次运行时，请在“应用程序”中按住 Control 点击 StatusPerch，然后选择“打开”。不要关闭 Gatekeeper。详见[安全安装指南](docs/user-manual/zh-Hans/1-installation.md)。
+> **首次打开**　1.0.2 使用临时签名，尚未经过 Apple 公证。若被拦截，请先核验文件，再按[安装指南](docs/user-manual/zh-Hans/1-installation.md)处理。macOS 15 及以上在“隐私与安全性”中查看提示。
 
-> **macOS 27：** 1.0.1 已适配苹果重新设计的菜单栏。升级后请按住 Command，将小竖线、箭头和待收纳图标重新排列一次；收起时图标会进入系统 `«` 溢出区域。默认推荐“扩展”以确保完整收纳；图标较少时可选择“标准”或“紧凑”来缩短空白。
+> **macOS 27**　“扩展”会随当前显示器启用所需占位。只有容量不足时才提示重启。系统可能显示自己的 « 溢出按钮。
 
 ## 主要功能
 
@@ -63,7 +63,7 @@ SHA-256：`239ee4ff1cc75bd7d5b2a8154cacc03e71e24e5931a403ebecade252433eb827`
 
 1. 下载并打开 DMG。
 2. 将 StatusPerch 拖入“应用程序”。
-3. 首次运行时，按住 Control 点击 StatusPerch，然后选择“打开”。
+3. 从“应用程序”启动，选择是否登录时启动，可以先点蓝色按钮试试收起和展开。
 4. 按住 Command，将小竖线和箭头拖到合适位置。
 5. 将需要收纳的低频图标移动到小竖线左侧。
 6. 单击箭头收起或展开收纳区。
@@ -83,7 +83,7 @@ StatusPerch 使用 macOS 提供的原生状态栏排列机制。部分 Apple 系
 - [安全政策](SECURITY.md)
 - [支持说明](SUPPORT.md)
 - [更新记录](CHANGELOG.md)
-- [1.0.1 发布说明](docs/release-notes/v1.0.1.md)
+- [1.0.2 发布说明](docs/release-notes/v1.0.2.md)
 
 ## 隐私
 
