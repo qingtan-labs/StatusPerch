@@ -43,12 +43,25 @@ The menu, tooltips, alerts, and VoiceOver labels update immediately.
 
 ## Software Update
 
-- **Check Automatically (Weekly)** is enabled by default and limits background checks to once every seven days. Turn it off to keep StatusPerch completely offline.
-- **Check for Updates…** checks immediately, including for a version you previously dismissed.
+Right-click the chevron and choose **Software Update**. These controls apply to updates after you [install 1.0.3](1-installation.md#upgrade).
 
-When a newer stable release is available, **Download Update** saves it directly to Downloads and opens the installation window. StatusPerch does not silently replace the installed app. Choosing **Not Now** prevents another automatic prompt for that same version; the next version can still be suggested. If the Mac is offline, automatic checks remain silent and menu-bar organization continues normally.
+### Update with one click
 
-Weekly checks continue while the app stays open and catch up after sleep. Manual checks do not change that schedule. Only downloads with a matching SHA-256 are saved and opened. Quit the old version before replacing it.
+**Check Automatically (Weekly)** is on by default. Your previous choice carries over when you upgrade. If a new stable release is available, choose **Update Now** to download, verify, install and restart StatusPerch. Your preferences stay in place.
+
+Choose **Not Now** to skip automatic reminders and installation for that version. You can still choose **Check for Updates…** to see it again. A manual check always asks before installation and leaves the weekly schedule unchanged.
+
+### Install automatically
+
+Automatic installation is off by default. To opt in, leave weekly checks on, select **Install Updates Automatically** and confirm with **Enable Automatic Installation**. Starting with the next scheduled check, StatusPerch can download, verify and install new versions and restart itself without asking again.
+
+Turn off **Install Updates Automatically** to go back to confirming each installation. Turning off weekly checks disables automatic installation as well. Turning checks back on leaves automatic installation off.
+
+### Cancel an update
+
+Use **Cancel This Update** during a check, download or preparation. Disabling either automatic option also stops an automatic download or preparation. Once replacement starts, it cannot be cancelled.
+
+Weekly checks continue while StatusPerch stays open and catch up after sleep. If your Mac is offline, background checks stay quiet and menu-bar organization keeps working. See [troubleshooting](4-troubleshooting.md#an-update-did-not-install) if an update fails.
 
 ## Report an Issue
 

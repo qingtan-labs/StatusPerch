@@ -85,6 +85,7 @@ svg { flex-shrink: 0; }
 .button.secondary { border: 1px solid var(--line); background: color-mix(in srgb, var(--surface) 88%, transparent); }
 .spec-list { display: flex; flex-wrap: wrap; gap: 16px 22px; margin: 16px 0 0; padding: 0; list-style: none; color: var(--muted); font-size: 12px; }
 .spec-list li { display: flex; align-items: center; gap: 5px; }
+.spec-list a { display: inline-flex; align-items: center; gap: 5px; min-height: 28px; text-decoration: underline; text-underline-offset: .2em; color: var(--cyan-deep); font-weight: 600; }
 .spec-list svg { color: var(--cyan-deep); }
 
 .hero-visual { position: relative; min-height: 500px; display: grid; place-items: center; }
@@ -171,6 +172,9 @@ svg { flex-shrink: 0; }
 .button.white { color: #101722; background: #fffdf8; }
 .text-link { display: inline-flex; align-items: center; gap: 7px; color: #d7d8d5; font-size: 13px; font-weight: 650; }
 .download-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; padding: 30px 64px 36px; border-top: 1px solid rgba(255,255,255,.09); background: rgba(0,0,0,.13); }
+.update-info { grid-column: 1 / -1; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.14); }
+.update-info h3 { display: flex; gap: 8px; align-items: center; }
+.update-info h3 svg { color: #79def5; flex-shrink: 0; }
 .download-meta h3 { font-size: 17px; margin: 0; }
 .download-meta p { margin: 8px 0 0; color: #c2cccf; font-size: 15px; line-height: 1.65; }
 .download-meta a { color: #79def5; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-size: 14px; }

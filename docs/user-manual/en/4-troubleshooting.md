@@ -41,6 +41,13 @@ Bartender, Ice, Hidden Bar, Dozer, and similar tools manage the same constrained
 
 Move StatusPerch to Applications, then open its menu and toggle Launch at Login. Check System Settings → General → Login Items & Extensions. If the menu says Compatibility Mode, confirm `~/Library/LaunchAgents/com.yestar.menu-organizer.plist` points to `/Applications/StatusPerch.app/Contents/MacOS/MenuOrganizer`.
 
+## An update did not install
+
+- **Still running 1.0.2 or earlier?** [Install 1.0.3 manually](1-installation.md#install) first. In-app installation applies to future releases.
+- **Asked to update from Applications?** Quit the app. Make sure you can write to the folder containing `/Applications/StatusPerch.app` or `~/Applications/StatusPerch.app`. Eject the disk image and open the installed copy. Check free disk space and try **Software Update → Check for Updates…**.
+- **Verification failed?** If the GitHub SHA-256 digest or independent release signature cannot be verified, stop. Keep using the current version and check the [official release page](https://github.com/qingtan-labs/StatusPerch/releases) for updates.
+- **The previous version reopened?** If the new app fails to start, StatusPerch tries to restore the previous version. After a rollback, automatic installation is turned off. Check manually when you’re ready to retry.
+
 ## Diagnostic log
 
 The bounded local log is at `~/Library/Logs/MenuOrganizer/diagnostic.log`. Review it before sharing and remove any personal filesystem information from system error text.

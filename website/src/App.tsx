@@ -190,7 +190,7 @@ function Checksum({ language }: { language: Language }) {
 export default function App() {
   const [language, setLanguage] = useState<Language>(initialLanguage);
   const t = copy[language];
-  const manual = `${githubUrl}/blob/${releaseTag}/docs/user-manual/${language === 'zh' ? 'zh-Hans' : 'en'}/1-installation.md`;
+  const manualRoot = `${githubUrl}/blob/${releaseTag}/docs/user-manual/${language === 'zh' ? 'zh-Hans' : 'en'}`;
 
   useEffect(() => {
     document.documentElement.lang = language === 'zh' ? 'zh-Hans' : 'en';
@@ -243,6 +243,7 @@ export default function App() {
             <p className="signing-note">{t.signing} <a href="#install">{t.instructions}</a></p>
             <ul className="spec-list" role="list">
               {t.specs.map((spec) => <li key={spec}><Check size={15} />{spec}</li>)}
+              <li><a href="#updates"><RefreshCw size={15} aria-hidden="true" />{t.updateLink}</a></li>
             </ul>
           </div>
 
@@ -325,9 +326,14 @@ export default function App() {
             </div>
             <div className="download-meta" id="install">
               <div><h3>{t.installTitle}</h3><p>{t.installBody}</p>
-                <a href={manual} target="_blank" rel="noreferrer">{t.more} <ArrowRight size={15} /></a>
+                <a href={`${manualRoot}/1-installation.md`} target="_blank" rel="noreferrer">{t.more} <ArrowRight size={15} /></a>
               </div>
               <div><h3>{t.gatekeeperTitle}</h3><p>{t.signing} {t.gatekeeperBody}</p></div>
+              <div className="update-info" id="updates">
+                <h3><RefreshCw size={18} aria-hidden="true" />{t.updateTitle}</h3>
+                <p>{t.updateBody}</p>
+                <a href={`${manualRoot}/3-settings.md`} target="_blank" rel="noreferrer">{t.updateGuide} <ArrowRight size={15} /></a>
+              </div>
               <Checksum language={language} />
             </div>
           </div>

@@ -4,30 +4,30 @@
 
 - macOS 13 Ventura 或更高版本。
 - Apple 芯片（`arm64`）或 Intel（`x86_64`）Mac。
-- 使用过程不需要账号、网络、屏幕录制或辅助功能权限。
+- 菜单栏收纳可离线使用，无需账号、屏幕录制或辅助功能权限。
 
 ## 下载
 
-从公共 GitHub Releases 页面下载：
+请从 [1.0.3 官方发布页](https://github.com/qingtan-labs/StatusPerch/releases/tag/v1.0.3) 下载通用安装包。
 
-`StatusPerch-1.0.2-Universal.dmg`
+`StatusPerch-1.0.3-Universal.dmg`
 
-可在终端验证 SHA-256：
+在终端运行下方命令，计算安装包的 SHA-256 摘要。
 
 ```bash
-shasum -a 256 ~/Downloads/StatusPerch-1.0.2-Universal.dmg
+shasum -a 256 ~/Downloads/StatusPerch-1.0.3-Universal.dmg
 ```
 
-正确结果：
+计算结果应与下方校验值一致。
 
-`68109fb23f613b42a23090fee13cd01ffec0b3012d16fcf0610f0266d5aa816d`
+`1f26afa2264d809dd0c5716bfd2a52c1ad0971efaa1a7f2735e72234ee8c4322`
 
 ## 安装
 
-1. 打开 DMG。
-2. 将 StatusPerch 拖入“应用程序”。
+1. 如果正在运行 1.0.2 或更早版本，请先右键点菜单栏箭头，退出 StatusPerch。
+2. 打开 DMG，把 StatusPerch 拖入“应用程序”。如果已有旧版，选择“替换”。
 3. 推出 StatusPerch 磁盘映像。
-4. 打开“应用程序”。
+4. 从“应用程序”打开 StatusPerch，原有设置会保留。
 
 ## 首次打开
 
@@ -40,11 +40,15 @@ shasum -a 256 ~/Downloads/StatusPerch-1.0.2-Universal.dmg
 
 ## 升级
 
-右键点箭头，退出旧版，再替换“应用程序”中的 StatusPerch。1.0.2 沿用 1.0.1 的设置和菜单栏位置标识。如果从更早版本升级后顺序异常，按住 ⌘ 拖动以调整位置。
+**从 1.0.2 或更早版本升级**　这次仍需按上面的步骤手动安装 1.0.3。如果 macOS 调整了图标顺序，可以按住 ⌘ 拖回原位。
+
+**安装 1.0.3 以后**　请把应用放在有写入权限的 `/Applications/StatusPerch.app` 或 `~/Applications/StatusPerch.app`。更新时只使用当前用户的权限。从 DMG 直接运行无法在应用内更新。
+
+应用默认每周检查一次。发现新版时，点“立即更新”即可下载、校验、安装并重启应用。也可以[开启自动安装或手动检查](3-settings.md#软件更新)。
 
 ## 卸载
 
 1. 先关闭“登录时自动启动”。
 2. 右键点箭头，选择“退出 StatusPerch”。
-3. 将 `/Applications/StatusPerch.app` 移到废纸篓。
+3. 将安装目录里的 `StatusPerch.app` 移到废纸篓。
 4. 如果兼容登录项仍存在，可删除 `~/Library/LaunchAgents/com.yestar.menu-organizer.plist`。

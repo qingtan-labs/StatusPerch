@@ -10,7 +10,11 @@ No. You perform ordering through the native Command-drag behavior provided by ma
 
 ## Does it connect to the internet?
 
-Menu-bar organization works offline. Weekly and manual checks contact GitHub. The installer is downloaded only after confirmation. You can disable automatic checks under Software Update. There are no accounts, analytics or cloud sync.
+Menu-bar organization works offline. Weekly and manual checks contact GitHub for release information. Turn off weekly checks under **Software Update** to stop background checks. There are no accounts, analytics or cloud sync.
+
+## Will StatusPerch restart without asking me?
+
+By default, it waits for you to choose **Update Now**. If you opt in to [automatic installation](3-settings.md#install-automatically), a weekly check can download and verify a new version, install it and restart StatusPerch. A manual check still asks first.
 
 ## Can it automatically identify and sort other apps' menu-bar items?
 
@@ -30,4 +34,4 @@ StatusPerch is a menu-bar accessory. Use its chevron or divider to open settings
 
 ## Is it open source?
 
-No. The public repository contains documentation and release binaries only. The application and brand are proprietary freeware.
+The public repository includes the website, user documentation and release binaries. The app source is private. The application and brand are proprietary freeware.

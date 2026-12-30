@@ -11,7 +11,7 @@
 <p align="center"><strong>让 macOS 菜单栏更安静。</strong></p>
 
 <p align="center">
-  本地优先 · 轻量原生 · 无需隐私权限 · English &amp; 简体中文
+  本地优先 · 轻量原生 · 无需屏幕录制或辅助功能权限 · English &amp; 简体中文
 </p>
 
 <p align="center">
@@ -36,13 +36,17 @@ StatusPerch 是一款轻量、原生的 macOS 菜单栏收纳工具。它在菜�
 
 | 版本 | 系统要求 | 架构 | 安装包 |
 | --- | --- | --- | --- |
-| 1.0.2 | macOS 13 Ventura 或更高版本 | Apple 芯片 + Intel（Universal 2） | [StatusPerch-1.0.2-Universal.dmg](https://github.com/qingtan-labs/StatusPerch/releases/download/v1.0.2/StatusPerch-1.0.2-Universal.dmg) |
+| 1.0.3 | macOS 13 Ventura 或更高版本 | Apple 芯片 + Intel（Universal 2） | [StatusPerch-1.0.3-Universal.dmg](https://github.com/qingtan-labs/StatusPerch/releases/download/v1.0.3/StatusPerch-1.0.3-Universal.dmg) |
 
-SHA-256：`68109fb23f613b42a23090fee13cd01ffec0b3012d16fcf0610f0266d5aa816d`
+SHA-256：`1f26afa2264d809dd0c5716bfd2a52c1ad0971efaa1a7f2735e72234ee8c4322`
 
-也可从 [Releases 页面](https://github.com/qingtan-labs/StatusPerch/releases)下载独立的 `SHA256SUMS` 校验文件。
+也可下载独立的 [SHA256SUMS](https://github.com/qingtan-labs/StatusPerch/releases/download/v1.0.3/SHA256SUMS) 校验文件。
 
-> **首次打开**　1.0.2 使用临时签名，尚未经过 Apple 公证。若被拦截，请先核验文件，再按[安装指南](docs/user-manual/zh-Hans/1-installation.md)处理。macOS 15 及以上在“隐私与安全性”中查看提示。
+**从 1.0.2 或更早版本升级**　请先退出旧版。打开 DMG，把 StatusPerch 拖入“应用程序”替换，再从那里启动。原有设置会保留。
+
+**以后怎么更新？** 右键点箭头，选择[软件更新](docs/user-manual/zh-Hans/3-settings.md#软件更新)。默认每周检查一次。发现新版后，点“立即更新”即可下载、校验、安装并重启应用。“自动安装更新”默认关闭，开启后仅每周检查发现的新版会自动安装。手动检查时仍会先询问。
+
+> **首次打开**　1.0.3 使用临时签名，尚未经过 Apple 公证。若被拦截，请先核验文件，再按[安装指南](docs/user-manual/zh-Hans/1-installation.md)处理。macOS 15 及以上在“隐私与安全性”中查看提示。
 
 > **macOS 27**　“扩展”会随当前显示器启用所需占位。只有容量不足时才提示重启。系统可能显示自己的 « 溢出按钮。
 
@@ -56,7 +60,7 @@ SHA-256：`68109fb23f613b42a23090fee13cd01ffec0b3012d16fcf0610f0266d5aa816d`
 - 支持跟随系统、English、简体中文。
 - 自动适配 macOS 亮色与暗色主题。
 - 菜单栏收纳完全在本地运行，不包含统计，不需要账号、屏幕录制或辅助功能权限。
-- 默认每周低频检查正式版更新，可关闭，也可随时手动检查并直接下载。
+- 支持一键更新和可选的自动安装。也可以关闭每周检查，随时手动检查。
 - Universal 2 原生支持 Apple 芯片和 Intel Mac。
 
 ## 快速上手
@@ -83,15 +87,15 @@ StatusPerch 使用 macOS 提供的原生状态栏排列机制。部分 Apple 系
 - [安全政策](SECURITY.md)
 - [支持说明](SUPPORT.md)
 - [更新记录](CHANGELOG.md)
-- [1.0.2 发布说明](docs/release-notes/v1.0.2.md)
+- [1.0.3 发布说明](docs/release-notes/v1.0.3.md)
 
 ## 隐私
 
-StatusPerch 不需要账号，也不包含统计。菜单栏收纳始终在本地完成，无需“屏幕录制”或“辅助功能”权限；唯一的联网功能是最多每周一次或由用户手动触发的 GitHub Releases 更新检查，并可关闭。详见[隐私说明](PRIVACY.md#简体中文)。
+StatusPerch 不需要账号，也不包含统计。菜单栏收纳始终在本地完成，无需“屏幕录制”或“辅助功能”权限。“软件更新”会访问 GitHub 检查版本和下载更新。你可以关闭每周检查。详见[隐私说明](PRIVACY.md#简体中文)。
 
 ## 关于本仓库
 
-本公共仓库仅包含用户文档、发布说明、品牌物料、校验值和可下载的二进制 Release，**不包含应用源码**。官方安装包仅通过本仓库的 Releases 页面提供。
+本公共仓库包含官网、用户文档、发布说明、品牌物料、校验值和二进制发行版。应用源码未公开，官方安装包由 [GitHub Releases](https://github.com/qingtan-labs/StatusPerch/releases) 提供。
 
 ## 许可
 

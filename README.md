@@ -11,7 +11,7 @@
 <p align="center"><strong>A quieter menu bar for macOS.</strong></p>
 
 <p align="center">
-  Local · Lightweight · Permission-free · English & 简体中文
+  Local · Lightweight · No Screen Recording or Accessibility access · English & 简体中文
 </p>
 
 <p align="center">
@@ -36,13 +36,17 @@ StatusPerch is a compact native macOS utility that places a movable boundary in 
 
 | Version | System | Architecture | Installer |
 | --- | --- | --- | --- |
-| 1.0.2 | macOS 13 Ventura or later | Apple silicon + Intel (Universal 2) | [StatusPerch-1.0.2-Universal.dmg](https://github.com/qingtan-labs/StatusPerch/releases/download/v1.0.2/StatusPerch-1.0.2-Universal.dmg) |
+| 1.0.3 | macOS 13 Ventura or later | Apple silicon + Intel (Universal 2) | [StatusPerch-1.0.3-Universal.dmg](https://github.com/qingtan-labs/StatusPerch/releases/download/v1.0.3/StatusPerch-1.0.3-Universal.dmg) |
 
-SHA-256: `68109fb23f613b42a23090fee13cd01ffec0b3012d16fcf0610f0266d5aa816d`
+SHA-256: `1f26afa2264d809dd0c5716bfd2a52c1ad0971efaa1a7f2735e72234ee8c4322`
 
-The checksum is also provided as a separate `SHA256SUMS` file on the [Releases page](https://github.com/qingtan-labs/StatusPerch/releases).
+The checksum is also available in [SHA256SUMS](https://github.com/qingtan-labs/StatusPerch/releases/download/v1.0.3/SHA256SUMS).
 
-> **First launch** · 1.0.2 is ad-hoc signed and has not been notarized by Apple. If blocked, verify the download and see the [installation guide](docs/user-manual/en/1-installation.md). macOS 15 and later use Privacy & Security for review.
+**Upgrading from 1.0.2 or earlier?** Quit StatusPerch, open the DMG and drag the app to Applications to replace the old copy. Launch it from there. Your settings carry over.
+
+**Future updates** · Right-click the chevron and choose [Software Update](docs/user-manual/en/3-settings.md#software-update). Weekly checks are on by default. Choose **Update Now** to download, verify, install and restart StatusPerch. **Install Updates Automatically** is off by default. It only applies to weekly checks. Manual checks always ask.
+
+> **First launch** · 1.0.3 is ad-hoc signed and has not been notarized by Apple. If blocked, verify the download and see the [installation guide](docs/user-manual/en/1-installation.md). macOS 15 and later use Privacy & Security for review.
 
 > **macOS 27** · Extended uses only the spacers needed by the current displays. A restart is suggested only when more are needed. The system « overflow may still appear.
 
@@ -55,8 +59,8 @@ The checksum is also provided as a separate `SHA256SUMS` file on the [Releases p
 - Launch at login with a compatibility fallback for the current build.
 - Follow the system language or choose English / Simplified Chinese.
 - Follow Light or Dark appearance automatically.
-- Keep menu-bar organization local with no analytics or accounts; optional weekly update checks can be switched off.
-- Check for stable updates automatically or manually, then download directly without opening a GitHub web page.
+- Organize your menu bar locally without an account or analytics.
+- Update with one click or opt in to automatic installation. You can turn off weekly checks and check manually.
 - Native Universal 2 build for Apple silicon and Intel Macs.
 
 ## Quick start
@@ -83,15 +87,15 @@ StatusPerch uses the ordering behavior provided by macOS. Some Apple system item
 - [Security policy](SECURITY.md)
 - [Support](SUPPORT.md)
 - [Changelog](CHANGELOG.md)
-- [1.0.2 release notes](docs/release-notes/v1.0.2.md)
+- [1.0.3 release notes](docs/release-notes/v1.0.3.md)
 
 ## Privacy
 
-StatusPerch does not require an account or contain analytics. Menu-bar organization stays local and works without Screen Recording or Accessibility access. Its only network feature checks GitHub Releases at most weekly or on demand, and can be disabled. Read the full [privacy statement](PRIVACY.md).
+StatusPerch runs locally without an account, analytics, Screen Recording or Accessibility access. Software Update contacts GitHub to check for releases and download updates. You can disable scheduled checks. Read the [privacy statement](PRIVACY.md).
 
 ## About this repository
 
-This public repository contains user documentation, release notes, brand artwork, checksums, and downloadable binary releases. It intentionally does **not** contain application source code. The official installers are available only from this repository's Releases page.
+This public repository contains the website, user guides, release notes, brand artwork, checksums and binary releases. The application source code is private. Official installers are hosted on [GitHub Releases](https://github.com/qingtan-labs/StatusPerch/releases).
 
 ## License
 
@@ -101,11 +105,11 @@ The StatusPerch application and brand assets are proprietary freeware. You may d
 
 ## 中文简介
 
-StatusPerch 是一款轻量、原生、本地优先的 macOS 菜单栏收纳工具。将低频图标放到边界左侧，即可通过箭头一键收起或展开；可选择每周或手动检查正式版更新。
+StatusPerch 是一款轻量、原生的 macOS 菜单栏收纳工具。把偶尔用的图标拖到竖线左侧，点一下箭头就能收起或展开。安装 1.0.3 后，默认每周检查，发现新版时点“立即更新”即可。也可以在[软件更新](docs/user-manual/zh-Hans/3-settings.md#软件更新)中选择自动安装。
 
 - [下载最新版](https://github.com/qingtan-labs/StatusPerch/releases/latest)
 - [简体中文用户手册](docs/user-manual/zh-Hans/README.md)
 - [安全安装说明](docs/user-manual/zh-Hans/1-installation.md)
 - [隐私说明](PRIVACY.md#简体中文)
 
-1.0.2 使用临时签名，尚未经过 Apple 公证。升级前请退出旧版。首次打开遇到拦截时请先阅读[安装指南](docs/user-manual/zh-Hans/1-installation.md)。
+从 1.0.2 或更早版本升级，请先退出旧版，再把应用拖入“应用程序”替换，原有设置会保留。1.0.3 使用临时签名，尚未经过 Apple 公证。首次打开遇到拦截时请先阅读[安装指南](docs/user-manual/zh-Hans/1-installation.md)。

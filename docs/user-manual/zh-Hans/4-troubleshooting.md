@@ -41,6 +41,13 @@ Bartender、Ice、Hidden Bar、Dozer 等工具会管理同一片有限空间，�
 
 确认应用位于“应用程序”，再重新切换“登录时自动启动”。检查“系统设置 → 通用 → 登录项与扩展”。兼容模式下可确认 `~/Library/LaunchAgents/com.yestar.menu-organizer.plist` 指向 `/Applications/StatusPerch.app/Contents/MacOS/MenuOrganizer`。
 
+## 更新没有安装成功
+
+- **还在使用 1.0.2 或更早版本**　请先[手动安装 1.0.3](1-installation.md#安装)，以后的版本就可以在应用内更新。
+- **提示从“应用程序”中更新**　先退出应用，确认 `/Applications/StatusPerch.app` 或 `~/Applications/StatusPerch.app` 所在文件夹可写。推出磁盘映像，从安装位置重新打开应用。确认磁盘空间充足后，再选“软件更新 → 检查更新…”。
+- **提示无法验证更新**　如果 GitHub 提供的 SHA-256 摘要或独立发布签名未通过验证，请停止安装。可以继续使用当前版本，稍后查看[官方发布页](https://github.com/qingtan-labs/StatusPerch/releases)。
+- **又打开了原来的版本**　如果新版无法启动，StatusPerch 会尝试恢复旧版。恢复后会关闭自动安装，你可以稍后手动检查更新。
+
 ## 诊断日志
 
 本地日志位于 `~/Library/Logs/MenuOrganizer/diagnostic.log`。分享前请检查并删除系统错误文本中可能出现的个人路径。

@@ -4,30 +4,30 @@
 
 - macOS 13 Ventura or later.
 - Apple silicon (`arm64`) or Intel (`x86_64`) Mac.
-- No account, network connection, Screen Recording, or Accessibility permission is required to use the app.
+- Menu-bar organization works offline without an account, Screen Recording or Accessibility access.
 
 ## Download
 
-Download the DMG from the public GitHub Releases page. For 1.0.2, the file is:
+Download the Universal DMG from the [official 1.0.3 release](https://github.com/qingtan-labs/StatusPerch/releases/tag/v1.0.3).
 
-`StatusPerch-1.0.2-Universal.dmg`
+`StatusPerch-1.0.3-Universal.dmg`
 
-Verify SHA-256 in Terminal if desired:
+In Terminal, run the following command to check the DMG’s SHA-256 digest.
 
 ```bash
-shasum -a 256 ~/Downloads/StatusPerch-1.0.2-Universal.dmg
+shasum -a 256 ~/Downloads/StatusPerch-1.0.3-Universal.dmg
 ```
 
-Expected checksum:
+The digest must match this value.
 
-`68109fb23f613b42a23090fee13cd01ffec0b3012d16fcf0610f0266d5aa816d`
+`1f26afa2264d809dd0c5716bfd2a52c1ad0971efaa1a7f2735e72234ee8c4322`
 
 ## Install
 
-1. Open the DMG.
-2. Drag StatusPerch to Applications.
+1. If you have 1.0.2 or earlier, right-click the chevron and quit StatusPerch first.
+2. Open the DMG and drag StatusPerch to Applications. Choose Replace if prompted.
 3. Eject the StatusPerch disk image.
-4. Open Applications.
+4. Open StatusPerch from Applications. Your existing preferences carry over.
 
 ## First launch
 
@@ -40,13 +40,17 @@ If the checksum differs or macOS warns about damage or malware, stop. Keep Gatek
 
 ## Upgrade
 
-Right-click the chevron and quit the old version before replacing StatusPerch in Applications. Version 1.0.2 keeps the preferences and menu-bar position identifiers used by 1.0.1. If an upgrade from an older release leaves icons out of order, hold Command and drag them back into place.
+**From 1.0.2 or earlier** · Follow the manual installation steps above to get 1.0.3. If macOS changes an icon’s position, hold Command and drag it back into place.
+
+**From 1.0.3 onward** · Keep the app at `/Applications/StatusPerch.app` or `~/Applications/StatusPerch.app` in a folder you can write to. The updater uses your existing permissions. A copy running from the DMG cannot update itself.
+
+By default, StatusPerch checks for updates weekly. Choose **Update Now** when prompted to download, verify, install and restart the app. You can also [enable automatic installation or check manually](3-settings.md#software-update).
 
 ## Uninstall
 
 1. Turn off Launch at Login.
 2. Right-click the chevron and choose Quit StatusPerch.
-3. Move `/Applications/StatusPerch.app` to Trash.
+3. Move `StatusPerch.app` from the Applications folder you used to Trash.
 4. If a compatibility login item remains, remove `~/Library/LaunchAgents/com.yestar.menu-organizer.plist`.
 
 Preferences and a small diagnostic log may remain for future reinstall compatibility.
